@@ -1,4 +1,5 @@
 # 🎙️ Chat with Sarthak Ahuja — Zero-Hallucination Video Knowledge Copilot
+🚀 **[Launch Live App on Streamlit Community Cloud](https://chat-with-sarthak-ahuja-prcxnydrg4natuwgj4giak.streamlit.app/)**
 
 **A ground-truth Retrieval-Augmented Generation (RAG) system built over Sarthak Ahuja's long-form YouTube episodes—combining Hybrid Search (Dense + BM25), Cross-Encoder Reranking, a Pre-LLM Hallucination Shield, and clickable YouTube timestamp jump links.**
 
